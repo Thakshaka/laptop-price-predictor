@@ -6,7 +6,7 @@
 3. Then we need to find the best machine learning algorithm with the best accuracy to solve the problem by training different models with different algorithms (linear regression, lasso regression, decision tree, random forest, etc.), tune the hyperparameters of the best model, and evaluate it.
 4. Finally, we can build the web application.
 
-## Command
+## Commands
 
 ```bash
 cd website
